@@ -1,0 +1,19 @@
+---
+export interface Props {
+  type?: string;
+  name: string;
+  placeholder?: string;
+  required?: boolean;
+  class?: string;
+}
+
+const { type = 'text', name, placeholder, required = false, class: className = '' } = Astro.props;
+---
+
+<input
+  type={type}
+  name={name}
+  placeholder={placeholder}
+  required={required}
+  class={`mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 ${className}`}
+>
