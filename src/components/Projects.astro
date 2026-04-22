@@ -2,28 +2,61 @@
 import Card from './Card.astro';
 ---
 
-<section id="projects" class="py-20">
-  <div class="container mx-auto px-4">
-    <h2 class="text-4xl font-bold text-center mb-12">My Projects</h2>
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-      <Card
-        title="Project 1"
-        description="A modern web application built with React and Node.js."
-        image="/images/project1.jpg"
-        link="#"
-      />
-      <Card
-        title="Project 2"
-        description="An e-commerce platform with advanced features."
-        image="/images/project2.jpg"
-        link="#"
-      />
-      <Card
-        title="Project 3"
-        description="A mobile app for productivity tracking."
-        image="/images/project3.jpg"
-        link="#"
-      />
+<section id="projects" class="py-24 bg-gray-50 rounded-3xl">
+  <div class="container mx-auto px-6">
+
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <p class="text-sm font-semibold tracking-widest uppercase text-gray-500 mb-2">
+        Portfolio
+      </p>
+
+      <h2 class="text-4xl md:text-5xl font-bold text-gray-900">
+        Featured Projects
+      </h2>
+
+      <p class="text-gray-600 max-w-2xl mx-auto mt-4">
+        A selection of projects focused on performance, user experience,
+        and clean design—built to help brands, businesses, and professionals
+        stand out online.
+      </p>
     </div>
+
+    <!-- Projects Grid -->
+    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+      <Card
+        title="Consulting Business Website"
+        description="A premium multi-page website built for a consulting brand, focused on clean design, trust-building, and client lead generation."
+        image="/images/project1.svg"
+        link="#"
+      />
+
+      <Card
+        title="Modern Portfolio Platform"
+        description="A sleek personal brand portfolio designed with performance, responsiveness, and strong visual storytelling using Astro and Tailwind CSS."
+        image="/images/project2.svg"
+        link="#"
+      />
+
+      <Card
+        title="Service-Based Business Landing Page"
+        description="A high-converting landing page created for a service business with strong CTA sections, modern UI, and mobile-first responsiveness."
+        image="/images/project3.svg"
+        link="#"
+      />
+
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center mt-14">
+      <a
+        href="/projects"
+        class="inline-flex items-center bg-blue-600 text-white px-6 py-3 rounded-xl font-medium hover:bg-blue-700 transition"
+      >
+        View All Projects
+      </a>
+    </div>
+
   </div>
 </section>

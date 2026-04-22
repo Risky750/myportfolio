@@ -1,44 +1,97 @@
 ---
 ---
 
-<header class="bg-gray-900 text-white py-4">
-  <div class="container mx-auto px-4 flex justify-between items-center">
-    <h1 class="text-2xl font-bold"><a href="/" class="hover:text-blue-400">My Portfolio</a></h1>
-    
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-lg border-b border-gray-100 shadow-sm">
+  <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+
+    <!-- Logo -->
+    <a 
+      href="/" 
+      class="text-2xl font-bold tracking-tight text-gray-900 hover:text-blue-600 transition"
+    >
+      Toluwani<span class="text-blue-600">.</span>
+    </a>
+
     <!-- Desktop Navigation -->
-    <nav class="hidden md:block">
-      <ul class="flex space-x-6">
-        <li><a href="/" class="hover:text-blue-400">Home</a></li>
-        <li><a href="/about" class="hover:text-blue-400">About</a></li>
-        <li><a href="/projects" class="hover:text-blue-400">Projects</a></li>
-        <li><a href="/contact" class="hover:text-blue-400">Contact</a></li>
-      </ul>
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="/" class="text-gray-700 hover:text-blue-600 font-medium transition">
+        Home
+      </a>
+      <a href="/about" class="text-gray-700 hover:text-blue-600 font-medium transition">
+        About
+      </a>
+      <a href="/projects" class="text-gray-700 hover:text-blue-600 font-medium transition">
+        Projects
+      </a>
+      <a href="/contact" class="text-gray-700 hover:text-blue-600 font-medium transition">
+        Contact
+      </a>
+
+      <a
+        href="/contact"
+        class="bg-blue-600 text-white px-5 py-2.5 rounded-xl font-medium hover:bg-blue-700 transition"
+      >
+        Let’s Talk
+      </a>
     </nav>
 
     <!-- Mobile Menu Button -->
-    <button class="md:hidden" id="menu-toggle">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+    <button 
+      id="menu-toggle"
+      class="md:hidden text-gray-900"
+      aria-label="Toggle Menu"
+    >
+      <svg
+        class="w-7 h-7"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16"
+        />
       </svg>
     </button>
+
   </div>
 
   <!-- Mobile Navigation -->
-  <nav class="md:hidden bg-gray-800 px-4 py-2" id="mobile-menu" style="display: none;">
-    <ul class="space-y-2">
-      <li><a href="/" class="block py-2 hover:text-blue-400">Home</a></li>
-      <li><a href="/about" class="block py-2 hover:text-blue-400">About</a></li>
-      <li><a href="/projects" class="block py-2 hover:text-blue-400">Projects</a></li>
-      <li><a href="/contact" class="block py-2 hover:text-blue-400">Contact</a></li>
-    </ul>
+  <nav
+    id="mobile-menu"
+    class="hidden md:hidden bg-white border-t border-gray-100 px-6 py-5 shadow-sm"
+  >
+    <div class="flex flex-col gap-4">
+      <a href="/" class="text-gray-700 hover:text-blue-600 font-medium">
+        Home
+      </a>
+      <a href="/about" class="text-gray-700 hover:text-blue-600 font-medium">
+        About
+      </a>
+      <a href="/projects" class="text-gray-700 hover:text-blue-600 font-medium">
+        Projects
+      </a>
+      <a href="/contact" class="text-gray-700 hover:text-blue-600 font-medium">
+        Contact
+      </a>
+
+      <a
+        href="/contact"
+        class="bg-blue-600 text-white text-center px-5 py-3 rounded-xl font-medium hover:bg-blue-700 transition"
+      >
+        Let’s Talk
+      </a>
+    </div>
   </nav>
 </header>
 
 <script>
-  const menuToggle = document.getElementById('menu-toggle');
-  const mobileMenu = document.getElementById('mobile-menu');
+  const menuToggle = document.getElementById("menu-toggle");
+  const mobileMenu = document.getElementById("mobile-menu");
 
-  menuToggle.addEventListener('click', () => {
-    mobileMenu.style.display = mobileMenu.style.display === 'none' ? 'block' : 'none';
+  menuToggle?.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
   });
 </script>
